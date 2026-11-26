@@ -1,4 +1,4 @@
-# Thiranex - Internship Portfolio
+# Thiranex - Internship 
 
 <div align="center">
 

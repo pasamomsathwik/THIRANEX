@@ -21,12 +21,11 @@ Welcome to my GitHub portfolio! This repository documents my learning journey an
 
 I enjoy turning ideas into working applications while improving my HTML, CSS, JavaScript, and React skills.
 
-## 🚀 Internship Projects
+## 🚀 Internship Project
 
 | Project | Description | Technologies | Links |
 | --- | --- | --- | --- |
-| **Personal Portfolio** | A modern, responsive portfolio showcasing my skills, services, projects, experience, CV, and contact information. | HTML, CSS, JavaScript | [View Folder](PERSOAL%20PORTFOLIO/) · [View README](PERSOAL%20PORTFOLIO/README.md) |
-| **TaskBuddy** | A React-based task management application for adding, updating, completing, and deleting tasks. Tasks are stored locally in the browser. | React, JavaScript, CSS, Vite | [Open Task Management](https://github.com/pasamomsathwik/THIRANEX/tree/main/TASK%20MANAGEMENT) · [View Details](TASK%20MANAGEMENT/README.md) |
+| **Personal Portfolio** | A modern, responsive portfolio showcasing my skills, services, projects, experience, CV, and contact information. | HTML, CSS, JavaScript | [View Folder](PERSOAL%20PORTFOLIO/) · [Open README](PERSOAL%20PORTFOLIO/README.md) |
 
 ## 🛠️ Personal Portfolio
 
@@ -51,42 +50,10 @@ The personal portfolio presents my background and professional work in a clean, 
 
 ```bash
 git clone https://github.com/pasamomsathwik/THIRANEX.git
-cd THIRANEX/PERSOAL\ PORTFOLIO
+cd "THIRANEX/PERSOAL PORTFOLIO"
 ```
 
 Open `index.html` in a browser.
-
-## ✅ Task Management Application
-
-**TaskBuddy** is a browser-based task manager built with React and Vite.
-
-### TaskBuddy Features
-
-- Create and add tasks
-- Update existing tasks
-- Mark tasks as completed
-- Delete tasks
-- Automatically save tasks in local browser storage
-- Responsive and easy-to-use interface
-
-### Run TaskBuddy Locally
-
-```bash
-cd "TASK MANAGEMENT"
-npm install
-npm run dev
-```
-
-Then open the local address displayed in the terminal, usually `http://localhost:5173`.
-
-### Available Commands
-
-```bash
-npm run dev     # Start the development server
-npm run build   # Create a production build
-npm run lint    # Check the code with Oxlint
-npm run preview # Preview the production build
-```
 
 ## 🔧 Repository Technologies
 
@@ -95,8 +62,6 @@ npm run preview # Preview the production build
 | HTML | Page structure and content |
 | CSS | Styling and responsive layouts |
 | JavaScript | Interactivity and application logic |
-| React | Task management interface |
-| Vite | Development and build tooling |
 
 ## 📂 Project Structure
 
@@ -104,14 +69,12 @@ npm run preview # Preview the production build
 THIRANEX/
 ├── PERSOAL PORTFOLIO/
 │   ├── index.html
+│   ├── style.css
+│   ├── script.js
 │   ├── README.md
-│   ├── assets/
-│   └── ...
-├── TASK MANAGEMENT/
-│   ├── index.html
-│   ├── package.json
-│   ├── vite.config.js
-│   └── README.md
+│   ├── Code.gs
+│   ├── Responses.xlsx
+│   └── images/
 └── README.md
 ```
 
@@ -119,8 +82,6 @@ THIRANEX/
 
 - [Thiranex Website](https://www.thiranex.in/)
 - [Personal Portfolio Folder](PERSOAL%20PORTFOLIO/)
-- [Task Management Folder](TASK%20MANAGEMENT/)
-- [TaskBuddy README](TASK%20MANAGEMENT/README.md)
 - [Repository Home](https://github.com/pasamomsathwik/THIRANEX)
 
 ## 🎯 My Goal
